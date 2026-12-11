@@ -2,7 +2,7 @@
 
 ## 1. WHAT THIS IS
 
-Crises Cinema ("Crises Cinema", crisescinema.storytimemaps.com) is a
+Crises Cinema (home of the essay "Disasters by the Decade", crisescinema.storytimemaps.com) is a
 data-essay site: Next.js 14 App Router, TypeScript, plain CSS per route, deployed
 on Vercel. Pages: the essay (`/`), Atlas of Ruin, Dispatches from the Ground,
 Control Room (`/control-room`, a playable scenario game), The Last Mile
