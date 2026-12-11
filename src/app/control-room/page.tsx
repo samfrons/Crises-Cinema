@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { abs } from '@/lib/site';
 import ControlRoomDesk from './Desk';
 
-const title = 'The Control Room — Disasters by the Decade';
+const title = 'The Control Room — Crises Cinema';
 const description =
   'You are the emergency chief. Real disasters replayed on their real clocks: you see only what '
   + 'officials knew at each moment, you make the calls, and the debrief sets your choices beside '
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     description,
     url: abs('/control-room'),
     type: 'article',
-    siteName: 'Disasters by the Decade',
+    siteName: 'Crises Cinema',
   },
   twitter: { card: 'summary_large_image', title, description },
 };

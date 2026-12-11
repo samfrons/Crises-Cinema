@@ -12,7 +12,7 @@ const stubbed = meta?.layersStubbed ?? [];
 const appealYears = meta?.appealYears ?? [];
 const countryCount = meta?.countryCount ?? 0;
 
-const title = 'The Last Mile — Disasters by the Decade';
+const title = 'The Last Mile — Crises Cinema';
 const description =
   'A field report on global disaster preparedness: six international indices mapped across '
   + `${countryCount || 170}-odd countries, fourteen official inquiries into what actually failed, `
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description,
     url: abs('/preparedness'),
     type: 'article',
-    siteName: 'Disasters by the Decade',
+    siteName: 'Crises Cinema',
   },
   twitter: { card: 'summary_large_image', title, description },
 };

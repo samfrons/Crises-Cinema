@@ -2,7 +2,7 @@ import { sheet, OG_SIZE, OG_TYPE } from './og';
 
 export const size = OG_SIZE;
 export const contentType = OG_TYPE;
-export const alt = 'The Control Room — Disasters by the Decade';
+export const alt = 'The Control Room — Crises Cinema';
 
 export default async function Image() {
   return sheet({

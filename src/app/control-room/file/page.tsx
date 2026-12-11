@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     description,
     url: abs('/control-room/file'),
     type: 'article',
-    siteName: 'Disasters by the Decade',
+    siteName: 'Crises Cinema',
   },
   twitter: { card: 'summary_large_image', title, description },
 };

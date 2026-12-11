@@ -37,7 +37,7 @@ export function metadataFor(kind: Kind, id: string): Metadata {
     title,
     description: d.description,
     alternates: { canonical: url },
-    openGraph: { title, description: d.description, url, type: 'article', siteName: 'Disasters by the Decade' },
+    openGraph: { title, description: d.description, url, type: 'article', siteName: 'Crises Cinema' },
     twitter: { card: 'summary_large_image', title, description: d.description },
   };
 }

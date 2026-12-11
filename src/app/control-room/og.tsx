@@ -21,7 +21,7 @@ async function poster() {
   }
 }
 
-export async function sheet({ title, line, phase, credit = 'CONTROL ROOM · DISASTERS BY THE DECADE' }: { title: string; line: string; phase: string; credit?: string }) {
+export async function sheet({ title, line, phase, credit = 'CONTROL ROOM · CRISES CINEMA' }: { title: string; line: string; phase: string; credit?: string }) {
   const font = await poster();
   const mono = 'ui-monospace, "Courier New", monospace';
   const long = title.length > 28;

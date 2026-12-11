@@ -87,7 +87,7 @@ export default function PreparednessReport({ initialCase = null }: { initialCase
       <header className="pr-masthead">
         <div className="wrap">
           <p className="pr-kicker rise rise-1">
-            A Crises Cinema field report · <a href="/">← Back to Disasters by the Decade</a>
+            A Crises Cinema field report · <a href="/">← Back to Crises Cinema</a>
           </p>
           <h1 className="pr-title rise rise-2">
             <span className="l1">The Last Mile</span>

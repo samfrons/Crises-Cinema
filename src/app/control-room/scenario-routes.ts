@@ -28,7 +28,7 @@ export function metadataFor(id: string, phase?: string): Metadata {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, type: 'article', siteName: 'Disasters by the Decade' },
+    openGraph: { title, description, url, type: 'article', siteName: 'Crises Cinema' },
     twitter: { card: 'summary_large_image', title, description },
   };
 }

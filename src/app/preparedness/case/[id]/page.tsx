@@ -17,7 +17,7 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, type: 'article', siteName: 'Disasters by the Decade' },
+    openGraph: { title, description, url, type: 'article', siteName: 'Crises Cinema' },
     twitter: { card: 'summary_large_image', title, description },
   };
 }

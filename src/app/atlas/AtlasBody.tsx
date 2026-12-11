@@ -15,7 +15,7 @@ export default function AtlasBody({ initial = null }: { initial?: Selection }) {
       <header className="at-masthead">
         <div className="wrap">
           <p className="at-kicker rise rise-1">
-            The territories · <a href="/">← Back to Disasters by the Decade</a>
+            The territories · <a href="/">← Back to Crises Cinema</a>
           </p>
           <h1 className="at-title rise rise-2">
             <span className="l1">The Atlas of Ruin</span>

@@ -15,7 +15,7 @@ const data = {
   land: landData as Dispatches['land'],
 } as Dispatches;
 
-const title = 'Dispatches from the Ground — Disasters by the Decade';
+const title = 'Dispatches from the Ground — Crises Cinema';
 const description =
   `The control group for a site about disaster movies: ${data.totalIndexed.toLocaleString()} real ` +
   `disaster posts from ${data.subs.length} corners of Reddit since ${data.indexAfter.slice(0, 4)}, ` +
@@ -25,7 +25,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title, description, type: 'article', siteName: 'Disasters by the Decade' },
+  openGraph: { title, description, type: 'article', siteName: 'Crises Cinema' },
   twitter: { card: 'summary_large_image', title, description },
 };
 
@@ -40,7 +40,7 @@ export default function DispatchesPage() {
       <header className="dis-masthead">
         <div className="wrap">
           <p className="dis-kicker rise rise-1">
-            The control group · <a href="/">← Back to Disasters by the Decade</a>
+            The control group · <a href="/">← Back to Crises Cinema</a>
           </p>
           <h1 className="dis-title rise rise-2">
             <span className="l1">Dispatches from the Ground</span>

@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /* ══════════════════════════════════════════════════════════════════════════
-   Disasters by the Decade
+   Crises Cinema
    Visual reference: the 1970s disaster-movie one-sheet and the exhibitor's
    pressbook — aged cream stock, hot process red, condensed poster type, and a
    credit block set in a typewriter face. Three type roles only:
@@ -223,6 +223,35 @@ section { padding: 76px 0; }
    ways in — a forced break between them so a link is never orphaned. */
 .hero-foot::after { content: ''; flex-basis: 100%; order: 1; height: 0; }
 .hero-foot > span:nth-child(n + 4) { order: 2; }
+.hero-go {
+  display: inline-block;
+  padding: 10px 0;
+  color: var(--ember);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+/* The game is the one call to action printed as a block, like a ticket. */
+.hero-go-play {
+  padding: 11px 16px;
+  background: var(--ink);
+  color: var(--paper-lit);
+  border: 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--ember);
+  transition: transform var(--t-mid) var(--ease), box-shadow var(--t-mid) var(--ease);
+}
+.hero-go-play:hover, .hero-go-play:focus-visible { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ember); }
+.hero-go-play:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ember);
+  transition-duration: var(--t-fast);
+  transition-timing-function: var(--ease-press);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-go-play { transition: none; }
+  .hero-go-play:hover, .hero-go-play:focus-visible, .hero-go-play:active { transform: none; box-shadow: 3px 3px 0 var(--ember); outline: 1px solid var(--ember); outline-offset: 2px; }
+}
 
 /* The split: one bar showing the four groups across the whole set. */
 .split { margin-top: 50px; }

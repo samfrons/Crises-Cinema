@@ -7,7 +7,7 @@ import './site-nav.css';
 
 /** The programme strip: one line of printed-index entries above every page. */
 const ITEMS = [
-  { href: '/', label: 'The Essay' },
+  { href: '/', label: 'Crises Cinema' },
   { href: '/atlas', label: 'Atlas' },
   { href: '/dispatches', label: 'Dispatches' },
   { href: '/control-room', label: 'Control Room' },

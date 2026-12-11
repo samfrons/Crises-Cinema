@@ -22,12 +22,12 @@ export default function Hero({ summary }: { summary: Summary }) {
     <header className="hero">
       <div className="wrap">
         <p className="hero-kicker rise rise-1">
-          A data essay · {summary.total} films · {summary.firstYear}–{summary.lastYear}
+          Now showing · a data essay, a game and six more screens
         </p>
 
         <h1 className="hero-title rise rise-2">
-          <span className="l1">Disasters by the Decade</span>
-          <span className="l2">According to Hollywood</span>
+          <span className="l1">Crises Cinema</span>
+          <span className="l2">Disasters by the Decade, According to Hollywood</span>
         </h1>
 
         <p className="hero-thesis rise rise-3">
@@ -65,19 +65,15 @@ export default function Hero({ summary }: { summary: Summary }) {
           <span><b>{peakCount}</b> films in {peakYear}, the busiest year</span>
           <span><b>{summary.decades.length}</b> decades on the reel</span>
           <span>
-            <a href="#reel" style={{ color: 'var(--ember)', textDecoration: 'none', borderBottom: '1px solid currentColor' }}>
-              Start the reel ↓
+            <a href="/control-room" className="hero-go hero-go-play">
+              Play the Control Room →
             </a>
           </span>
           <span>
-            <a href="#explorer" style={{ color: 'var(--ember)', textDecoration: 'none', borderBottom: '1px solid currentColor' }}>
-              Browse the catalogue ↓
-            </a>
+            <a href="#programme" className="hero-go">Tonight’s bill ↓</a>
           </span>
           <span>
-            <a href="/atlas" style={{ color: 'var(--ember)', textDecoration: 'none', borderBottom: '1px solid currentColor' }}>
-              Open the atlas →
-            </a>
+            <a href="#reel" className="hero-go">Start the essay ↓</a>
           </span>
         </div>
       </div>
