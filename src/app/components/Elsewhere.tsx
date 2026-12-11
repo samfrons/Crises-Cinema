@@ -2,7 +2,7 @@ import './elsewhere.css';
 
 /** One sibling-link set for every colophon, so no page forgets a new screen. */
 const PAGES = [
-  { href: '/', label: 'The Essay' },
+  { href: '/', label: 'Crises Cinema' },
   { href: '/atlas', label: 'The Atlas of Ruin' },
   { href: '/dispatches', label: 'Dispatches from the Ground' },
   { href: '/control-room', label: 'The Control Room' },

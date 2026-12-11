@@ -9,16 +9,16 @@ import Elsewhere from '@/app/components/Elsewhere';
 const manifest = reelData as unknown as ReelManifest;
 const { clips, rejected } = manifest;
 
-const title = 'The First Reels — Disasters by the Decade';
+const title = 'The First Reels — Crises Cinema';
 const description =
   'Ten public-domain disaster films, 1900–1930, streamed from the Internet Archive ' +
-  'with their paperwork attached. A companion reel to Disasters by the Decade.';
+  'with their paperwork attached. A companion reel to Crises Cinema.';
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: abs('/reel') },
-  openGraph: { title, description, url: abs('/reel'), type: 'article', siteName: 'Disasters by the Decade' },
+  openGraph: { title, description, url: abs('/reel'), type: 'article', siteName: 'Crises Cinema' },
   twitter: { card: 'summary_large_image', title, description },
 };
 
@@ -34,7 +34,7 @@ export default function ReelPage() {
       <header className="rl-masthead">
         <div className="wrap">
           <p className="rl-kicker rise rise-1">
-            From the vault · <a href="/">← A companion to Disasters by the Decade</a>
+            From the vault · <a href="/">← A companion to Crises Cinema</a>
           </p>
           <h1 className="rl-mast-title rise rise-2">
             <span className="l1">The First Reels</span>

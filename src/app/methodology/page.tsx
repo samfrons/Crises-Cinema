@@ -8,7 +8,7 @@ import Elsewhere from '@/app/components/Elsewhere';
 
 const summary = summaryData as unknown as Summary;
 
-const title = 'Methodology — Disasters by the Decade';
+const title = 'Methodology — Crises Cinema';
 const description =
   'How this project mapped the disaster-movie genre, and how that map narrowed down to ' +
   'the eleven families, plot-language tally, and decade breakdowns actually shipped in the data.';
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: abs('/methodology') },
-  openGraph: { title, description, url: abs('/methodology'), type: 'article', siteName: 'Disasters by the Decade' },
+  openGraph: { title, description, url: abs('/methodology'), type: 'article', siteName: 'Crises Cinema' },
   twitter: { card: 'summary_large_image', title, description },
 };
 
@@ -29,7 +29,7 @@ export default function MethodologyPage() {
       <header className="md-masthead">
         <div className="wrap">
           <p className="md-kicker rise rise-1">
-            Behind the numbers · <a href="/">← Back to Disasters by the Decade</a>
+            Behind the numbers · <a href="/">← Back to Crises Cinema</a>
           </p>
           <h1 className="md-mast-title rise rise-2">
             <span className="l1">Methodology</span>

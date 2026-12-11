@@ -31,7 +31,7 @@ export function generateMetadata({ params }: Props): Metadata {
   const dominant = group.row?.dominant ? family(group.row.dominant).label.toLowerCase() : null;
   const title = `${group.slug} — ${group.films.length} disaster films | The Catalogue`;
   const description =
-    `Every disaster film in the ${group.slug} from Disasters by the Decade: ${group.films.length} titles` +
+    `Every disaster film in the ${group.slug} from Crises Cinema: ${group.films.length} titles` +
     `${dominant ? `, mostly ${dominant}` : ''}, with director, country, rating and plot.`;
 
   return {
@@ -43,7 +43,7 @@ export function generateMetadata({ params }: Props): Metadata {
       description,
       url: abs(`/catalogue/${group.slug}`),
       type: 'article',
-      siteName: 'Disasters by the Decade',
+      siteName: 'Crises Cinema',
     },
     twitter: { card: 'summary_large_image', title, description },
   };

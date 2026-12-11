@@ -11,7 +11,6 @@
   gap: 26px;
 }
 .pg-grid > li { grid-column: span 4; }
-.pg-grid > li:nth-child(n + 4) { grid-column: span 3; }
 
 .pg-card {
   position: relative;
@@ -103,22 +102,257 @@
 .pg-card:hover .pg-go,
 .pg-card:focus-visible .pg-go { color: var(--ember); transform: translateX(4px); }
 
+/* ── Numbers on the card, and the line that says where they came from ── */
+.pg-stats {
+  display: flex;
+  gap: 22px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--rule);
+}
+.pg-stat { display: flex; flex-direction: column; gap: 2px; }
+.pg-stat b {
+  font-family: var(--data);
+  font-weight: 400;
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.pg-stat span, .pg-source {
+  font-family: var(--data);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.pg-source { display: block; margin-top: 10px; letter-spacing: 0.06em; }
+
+.pg-row-h {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 52px 0 18px;
+  font-family: var(--data);
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.pg-row-h::after { content: ''; flex: 1; height: 1px; background: var(--ink); }
+
+/* ══ The feature attraction: an ink one-sheet with the desk beside it ════ */
+
+.pg-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  margin-top: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--paper-deep);
+  position: relative;
+}
+.pg-feature::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid color-mix(in srgb, var(--paper) 14%, transparent);
+  pointer-events: none;
+}
+.pg-feature-bill { padding: 40px 40px 38px; border-right: 1px dashed color-mix(in srgb, var(--paper) 22%, transparent); }
+.pg-feature-eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 22px;
+  font-family: var(--data);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--rule);
+}
+.pg-badge {
+  background: var(--ember);
+  color: var(--paper-lit);
+  padding: 5px 9px 4px;
+}
+.pg-feature-title {
+  margin: 0;
+  font-family: var(--poster);
+  font-weight: 400;
+  font-size: clamp(48px, 7vw, 96px);
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+.pg-feature-title a {
+  color: var(--paper-lit);
+  text-decoration: none;
+  transition: color var(--t-mid) var(--ease);
+}
+.pg-feature-title a:hover { color: var(--paper-deep); }
+.pg-feature-title a:focus-visible { outline: 2px solid var(--ember); outline-offset: 4px; }
+.pg-feature-tag {
+  margin: 16px 0 0;
+  font-family: var(--data);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--paper);
+}
+.pg-feature-blurb {
+  margin: 20px 0 28px;
+  max-width: 46ch;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--rule);
+}
+.pg-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 24px;
+  background: var(--paper-lit);
+  color: var(--ink);
+  font-family: var(--data);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--paper-lit);
+  box-shadow: 4px 4px 0 var(--ember);
+  transition: transform var(--t-mid) var(--ease), box-shadow var(--t-mid) var(--ease);
+}
+.pg-cta:hover, .pg-cta:focus-visible { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ember); }
+.pg-cta:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ember);
+  transition-duration: var(--t-fast);
+  transition-timing-function: var(--ease-press);
+}
+.pg-cta:focus-visible { outline: 2px solid var(--paper-lit); outline-offset: 4px; }
+
+.pg-feature-desk { padding: 34px 32px 30px; display: flex; flex-direction: column; }
+.pg-desk-h {
+  margin: 0 0 14px;
+  font-family: var(--data);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--rule);
+}
+.pg-tickets { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; align-content: start; flex: 1; }
+.pg-ticket {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 64px;
+  padding: 12px 16px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  /* ticket-stub notches */
+  -webkit-mask: radial-gradient(circle 7px at 0 50%, transparent 98%, black) left / 51% 100% no-repeat,
+                radial-gradient(circle 7px at 100% 50%, transparent 98%, black) right / 51% 100% no-repeat;
+          mask: radial-gradient(circle 7px at 0 50%, transparent 98%, black) left / 51% 100% no-repeat,
+                radial-gradient(circle 7px at 100% 50%, transparent 98%, black) right / 51% 100% no-repeat;
+  transition: background-color var(--t-mid) var(--ease);
+}
+.pg-ticket:hover, .pg-ticket:focus-visible { background: var(--paper-lit); }
+.pg-ticket:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.pg-ticket-no {
+  font-family: var(--data);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-right: 14px;
+  border-right: 1px dashed var(--rule);
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+.pg-ticket-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.pg-ticket-title { font-family: var(--poster); font-size: 23px; line-height: 1; }
+.pg-ticket-meta {
+  font-family: var(--data);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.pg-ticket-go {
+  font-family: var(--data);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ember);
+  transition: transform var(--t-mid) var(--ease);
+}
+.pg-ticket:hover .pg-ticket-go, .pg-ticket:focus-visible .pg-ticket-go { transform: translateX(4px); }
+.pg-feature-desk .pg-source { color: var(--rule); margin-top: 14px; }
+
+/* ── Short subjects: a compact strip ── */
+.pg-card-sm { flex-direction: row; gap: 18px; align-items: flex-start; padding: 20px; }
+.pg-card-sm .pg-motif { margin: 2px 0 0; flex: none; }
+.pg-sm-text { display: flex; flex-direction: column; gap: 6px; }
+.pg-card-sm .pg-title { font-size: 26px; margin: 0; }
+.pg-card-sm .pg-blurb { font-size: 14.5px; }
+
+.pg-main {
+  margin: 44px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--data);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.pg-main a {
+  display: inline-block;
+  padding: 10px 0;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ember);
+}
+.pg-main a:hover { color: var(--ember); }
+
 @media (max-width: 960px) {
+  .pg-feature { grid-template-columns: 1fr; }
+  .pg-feature-bill { border-right: 0; border-bottom: 1px dashed color-mix(in srgb, var(--paper) 22%, transparent); }
   .pg-grid { grid-template-columns: repeat(2, 1fr); gap: 22px; }
-  .pg-grid > li, .pg-grid > li:nth-child(n + 4) { grid-column: auto; }
-  .pg-grid > li:last-child { grid-column: 1 / -1; }
+  .pg-grid > li { grid-column: auto; }
+  .pg-grid-major > li:last-child { grid-column: 1 / -1; }
+  .pg-grid-minor { grid-template-columns: 1fr; gap: 14px; }
 }
 @media (max-width: 600px) {
   .pg-grid { grid-template-columns: 1fr; gap: 20px; }
-  .pg-grid > li:last-child { grid-column: auto; }
+  .pg-grid-major > li:last-child { grid-column: auto; }
   .pg-card { padding: 20px 18px 18px; }
   .pg-card::after { left: 18px; right: 18px; }
+  .pg-feature { box-shadow: 5px 5px 0 var(--paper-deep); }
+  .pg-feature-bill { padding: 28px 22px 28px; }
+  .pg-feature-desk { padding: 24px 16px 22px; }
+  .pg-ticket { gap: 12px; padding: 12px 14px; }
+  .pg-ticket-no { padding-right: 10px; }
+  .pg-ticket-title { font-size: 20px; }
+  .pg-ticket-go { display: none; }
+  .pg-stats { gap: 18px; }
+  .pg-row-h { margin-top: 40px; }
 }
+
+
 /* Reduced motion: no lift, no travel — the card answers in ink alone: the
    ember rule is simply there, the motif and cue take the ember, and the
    keyline darkens so the hovered card still reads as picked up. */
 @media (prefers-reduced-motion: reduce) {
-  .pg-card, .pg-card::after, .pg-motif, .pg-go { transition: none; }
+  .pg-card, .pg-card::after, .pg-motif, .pg-go,
+  .pg-cta, .pg-ticket, .pg-ticket-go, .pg-feature-title a { transition: none; }
+  .pg-cta:hover, .pg-cta:focus-visible, .pg-cta:active { transform: none; box-shadow: 4px 4px 0 var(--ink); }
+  .pg-ticket:hover .pg-ticket-go, .pg-ticket:focus-visible .pg-ticket-go { transform: none; }
+  .pg-ticket:hover, .pg-ticket:focus-visible { outline: 1px solid var(--paper-deep); outline-offset: -1px; }
   .pg-card:hover, .pg-card:focus-visible, .pg-card:active { transform: none; box-shadow: 5px 5px 0 var(--paper-deep); }
   .pg-card:hover .pg-motif, .pg-card:focus-visible .pg-motif,
   .pg-card:hover .pg-go, .pg-card:focus-visible .pg-go { transform: none; }

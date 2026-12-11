@@ -7,7 +7,7 @@ import './globals.css';
 
 const summary = summaryData as unknown as Summary;
 
-const title = 'Disasters by the Decade — According to Hollywood';
+const title = 'Crises Cinema — Disasters by the Decade, According to Hollywood';
 const description =
   `A data essay on ${summary.total} disaster films from ${summary.firstYear} to ${summary.lastYear}, ` +
   'sorted by what Hollywood was actually afraid of, decade by decade.';
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title,
   description,
-  applicationName: 'Disasters by the Decade',
+  applicationName: 'Crises Cinema',
   authors: [{ name: 'Sam Frons' }],
   keywords: ['disaster movies', 'data visualisation', 'film history', 'data essay', 'Hollywood'],
   alternates: { canonical: abs('/') },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     description,
     url: abs('/'),
     type: 'article',
-    siteName: 'Disasters by the Decade',
+    siteName: 'Crises Cinema',
   },
   twitter: { card: 'summary_large_image', title, description },
   // Belt and braces with robots.txt: the same permission, stated in the page

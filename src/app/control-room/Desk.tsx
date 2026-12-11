@@ -34,7 +34,7 @@ export default function ControlRoomDesk({ entry }: { entry?: Entry }) {
       <header className="cr-masthead">
         <div className="wrap">
           <p className="cr-kicker rise rise-1">
-            <a href="/">Disasters by the Decade</a>
+            <a href="/">Crises Cinema</a>
             <span aria-hidden>·</span>
             <span>An interactive companion</span>
           </p>

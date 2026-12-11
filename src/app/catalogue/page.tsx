@@ -23,14 +23,14 @@ import Elsewhere from '@/app/components/Elsewhere';
 
 const title = `The Catalogue — all ${summary.total} disaster films, ${summary.firstYear}–${summary.lastYear}`;
 const description =
-  `Every one of the ${summary.total} films behind Disasters by the Decade, one page per decade and ` +
+  `Every one of the ${summary.total} films behind Crises Cinema, one page per decade and ` +
   'categorised by what goes wrong — with director, country, rating and plot. Plain HTML, no scripts.';
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: abs('/catalogue') },
-  openGraph: { title, description, url: abs('/catalogue'), type: 'article', siteName: 'Disasters by the Decade' },
+  openGraph: { title, description, url: abs('/catalogue'), type: 'article', siteName: 'Crises Cinema' },
   twitter: { card: 'summary_large_image', title, description },
 };
 
@@ -42,7 +42,7 @@ export default function CatalogueIndex() {
       <header className="cat-masthead">
         <div className="wrap">
           <p className="cat-kicker rise rise-1">
-            The full index · <a href="/">← Back to Disasters by the Decade</a>
+            The full index · <a href="/">← Back to Crises Cinema</a>
           </p>
           <h1 className="cat-title rise rise-2">The Catalogue</h1>
           <p className="cat-lede rise rise-3">

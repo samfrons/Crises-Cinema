@@ -41,7 +41,7 @@ function build(): string {
   const lines: string[] = [];
   const L = (s = '') => lines.push(s);
 
-  L('# Disasters by the Decade — According to Hollywood');
+  L('# Crises Cinema — According to Hollywood');
   L();
   L(`> A data essay on ${total} disaster films released between ${firstYear} and ${lastYear},`);
   L('> classified by what actually goes wrong in them, then counted decade by decade.');

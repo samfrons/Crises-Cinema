@@ -5,7 +5,7 @@ import { scenarioIds, sheetFor } from '../scenario-routes';
 export const size = OG_SIZE;
 export const contentType = OG_TYPE;
 export const dynamicParams = false;
-export const alt = 'The Control Room — Disasters by the Decade';
+export const alt = 'The Control Room — Crises Cinema';
 export const generateStaticParams = () => scenarioIds().map((scenario) => ({ scenario }));
 
 export default async function Image({ params }: { params: { scenario: string } }) {

@@ -15,13 +15,12 @@ export default function Page() {
       <a className="skip" href="#reel">Skip to the chart</a>
 
       <Hero summary={summary} />
-      <hr className="hr" />
+
+      <ProgrammeGallery />
 
       <main id="main">
         <FearIndex summary={summary} />
       </main>
-
-      <ProgrammeGallery />
 
       <footer className="colophon">
         <div className="wrap">
@@ -38,89 +37,9 @@ export default function Page() {
               disaster movies the end is only the beginning of understanding.
             </p>
             <p>
-              <a
-                href="/atlas"
-                style={{
-                  fontFamily: 'var(--data)',
-                  fontSize: 11.5,
-                  letterSpacing: '0.1em',
-                  textTransform: 'uppercase',
-                  color: 'var(--paper)',
-                  textDecoration: 'none',
-                  borderBottom: '1px solid var(--ember)',
-                  paddingBottom: 2,
-                }}
-              >
-                See where it all happens — the Atlas of Ruin →
-              </a>
-            </p>
-            <p>
-              <a
-                href="/dispatches"
-                style={{
-                  fontFamily: 'var(--data)',
-                  fontSize: 11.5,
-                  letterSpacing: '0.1em',
-                  textTransform: 'uppercase',
-                  color: 'var(--paper)',
-                  textDecoration: 'none',
-                  borderBottom: '1px solid var(--ember)',
-                  paddingBottom: 2,
-                }}
-              >
-                See the real thing — dispatches from disaster Reddit →
-              </a>
-            </p>
-            <p>
-              <a
-                href="/reel"
-                style={{
-                  fontFamily: 'var(--data)',
-                  fontSize: 11.5,
-                  letterSpacing: '0.1em',
-                  textTransform: 'uppercase',
-                  color: 'var(--paper)',
-                  textDecoration: 'none',
-                  borderBottom: '1px solid var(--ember)',
-                  paddingBottom: 2,
-                }}
-              >
-                Watch the first reels — ten public-domain films, 1900–1930 →
-              </a>
-            </p>
-            <p>
-              <a
-                href="/preparedness"
-                style={{
-                  fontFamily: 'var(--data)',
-                  fontSize: 11.5,
-                  letterSpacing: '0.1em',
-                  textTransform: 'uppercase',
-                  color: 'var(--paper)',
-                  textDecoration: 'none',
-                  borderBottom: '1px solid var(--ember)',
-                  paddingBottom: 2,
-                }}
-              >
-                Ask who is actually ready — the preparedness essay →
-              </a>
-            </p>
-            <p>
-              <a
-                href="/control-room"
-                style={{
-                  fontFamily: 'var(--data)',
-                  fontSize: 11.5,
-                  letterSpacing: '0.1em',
-                  textTransform: 'uppercase',
-                  color: 'var(--paper)',
-                  textDecoration: 'none',
-                  borderBottom: '1px solid var(--ember)',
-                  paddingBottom: 2,
-                }}
-              >
-                Make the call yourself — the Control Room →
-              </a>
+              The house runs eight screens. The essay is the main feature; the Control Room, the
+              Atlas, the Dispatches, the Last Mile, the First Reels, the Catalogue and the
+              Methodology are billed above it in the lobby.
             </p>
           </div>
 
